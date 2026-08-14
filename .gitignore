@@ -1,0 +1,8 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (in case you later add tooling)
+node_modules/
+*.log
