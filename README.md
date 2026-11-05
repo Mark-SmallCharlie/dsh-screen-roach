@@ -1,4 +1,4 @@
-# dsh-screen-roach 🪳
+# dsh-screen-roach 🪳 一只生动灵活的蟑螂爬行在你的屏幕上
 
 让一只**写实的蟑螂**在 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) 的网页界面上四处爬行的动态 Cordis 插件。
 
